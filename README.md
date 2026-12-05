@@ -12,4 +12,4 @@ I build Minecraft server plugins for Paper (Java).
 **Stack:** Java 25 · Paper API · Gradle · MockBukkit · Vault · PlaceholderAPI · SQLite/MySQL
 
 **Commissions:** small and medium custom plugins, fixes and version updates.
-Written brief, fixed price, demo before final payment.
+Written brief, fixed price, demo before final payment. Contact: [BuiltByBit](https://builtbybit.com/members/mmartis.1016474/)
